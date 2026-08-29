@@ -161,7 +161,7 @@ def delivery(del_ord_id:int,yes_or_no:bool):
                         i['status']='cancelled'
                         return {'message':'😔you order is cancelled'}
                 
-# to-do --->  total sales,total orders , total back orders,
+# for creating the repost of the all things
 @app.get('/total/')
 def repo():
     total_money = 0
